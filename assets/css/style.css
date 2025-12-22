@@ -1,13 +1,13 @@
 * {
-  boder:0;
-  box-sizing:boder-box;
+  border:0;
+  box-sizing:border-box;
   margin:0;
   padding:0;
   
 }
 
 body{
-  bacground: #FFFFFF;
+  background: #FFFFFF;
   display:flex;
   font-size:calc(16px+(20-16)*(100vw-320px)/(1280-320));
     height:100vh;
