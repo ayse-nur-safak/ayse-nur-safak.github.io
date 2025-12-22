@@ -45,5 +45,29 @@ body{
   height:4em;
   z-index:1;
 }
-
-
+.cat__segment:first-of-type:before{
+  background: 
+    radial-gradient(0.25em 0.25em at 1.25em 1.6em,#FFFFFF 48%,rgba(255,255,255,0) 50%),
+      radial-gradient(0.50em 0.50em at 1.25em 1.75em,#1a1a1a 48%, rgba(26, 26, 26, 0) 50%),
+        radial-gradient(0.75em 0.75em at 1.25em 1.75em,#82A300 48%, rgba(130, 163, 0, 0) 50%),
+          radial-gradient(0.25em 0.25em at 2.75em 1.6em,#FFFFFF 48%,rgba(255,255,255,0) 50%),
+            radial-gradient(0.50em 0.50em at 2.75em 1.75em,#1a1a1a 48%, rgba(26, 26, 26, 0) 50%),
+              radial-gradient(0.75em 0.75em at 2.75em 1.75em,#82A300 48%, rgba(130, 163, 0, 0) 50%)
+                radial-gradient(0.9em 0.8em at 1.5em 2.65em, #0D0B0B 48%, rgba(26,26,26,0) 50%),
+                  radial-gradient(0.9em 0.8em at 2.5em 2.65em, #0D0B0B 48%, rgba(26,26,26,0) 50%),
+                    radial-gradient(1em 0.8em at 1.6em 2.75em, #1a1a1a 48%, rgba(26,26,26,0) 50%),
+                      radial-gradient(1em 0.8em at 2.4em 2.75em, #1a1a1a 48%, rgba(26,26,26,0) 50%),
+                        radial-gradient(0.75em 0.75em at 50% 2.25em,#e69999 48%, rgba(230, 153, 153, 0) 50%),
+                          radial-gradient(4em 3em at 50% 2em, #000000 48%, rgba(0,0,0,0) 50%),
+                            radial-gradient(4em 3em at 50% 2.2em, #0D0B0B 48%, rgba(26,26,26,0) 50%)
+                              radial-gradient(1em 3em at 0.75em 1.5em,#e69999 39%, white 40% 49%,rgba(255, 255, 255, 0) 50%),
+                            radial-gradient(1em 3em at 3.25em 1.5em,#e69999 39%, white 40% 49%, rgba(255, 255, 255, 0) 50%),
+                              radial-gradient(1em 2em at 0.5em 2.8em, white 48%, rgba(255, 255, 255, 0) 50%),
+                                radial-gradient(1em 2em at 0.5em 3em,#cccccc 48%, rgba(204, 204, 204,0) 50%), 
+                                  radial-gradient(1em 2em at 3.5em 2.8em,white 48%, rgba(255, 255, 255, 0) 50%),
+                                    radial-gradient(1em 2em at 3.5em 3em,#cccccc 48%, rgba(204, 204, 204, 0) 50%);
+  background-repeat:no-repeat;}
+.cat__segment:last-of-type{
+  width:3em;
+  height:4em;
+}
